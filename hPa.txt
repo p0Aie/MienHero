@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Object2334</title>
+</head>
+<body>
+Full name:
+<hr>
+<br>name:
+<br> class:
+<br> number:
+</body>
+</html>
